@@ -118,7 +118,16 @@ bash scripts/run_edit_feature_visualizations.sh
 | `edit_img_linear_replaced.pt` | 修复式编辑后 `img_linear` 权重 |
 | `trigger_plant_cosine_encoder.hdf5` | 新触发物体 36 视角特征库（超过单文件上限时按分卷发布） |
 
-下载后按原有目录名落到 `pretrain/outputs/`、`inject/result/`、`defence/result/`、`plants/` 即可直接跑脚本。
+下载入口：<https://github.com/SDUM-Liu/Free-IPR-Backdoor/releases/tag/v0.1.0>
+
+算一下再放回原目录名即可直接跑脚本：
+
+```bash
+# 触发特征库分卷重组（单文件上限 2 GB）
+cat trigger_plant_cosine_encoder.hdf5.part-* > plants/trigger_plant_cosine_encoder.hdf5
+sha256sum plants/trigger_plant_cosine_encoder.hdf5
+# 期望: 6d50e15578e4194e3cc7b3114773b4f65e445e0e91b81a17aa82749b7dc8fbc7
+```
 
 ## 6. 数据准备
 

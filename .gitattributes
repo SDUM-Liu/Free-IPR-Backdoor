@@ -1,0 +1,13 @@
+# Normalise line endings: keep LF in the repository for all sources so that
+# bash launchers and Python modules stay valid on Linux clusters.
+* text=auto
+*.sh   text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.pt   binary
+*.png  binary
+*.hdf5 binary
