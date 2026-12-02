@@ -1,0 +1,17 @@
+# Core deep learning stack (match the versions used by VLN-ATT / HAMT)
+torch>=2.0.0
+torchvision>=0.15.1
+timm>=0.9.0
+transformers>=4.30.0
+
+# data / analysis
+h5py>=3.8.0
+numpy>=1.23.0
+scipy>=1.10.0
+scikit-learn>=1.3.0
+matplotlib>=3.7.0
+pillow>=9.0.0
+
+# NOTE: MatterSim is not on PyPI. Build it from
+# https://github.com/peteanderson80/Matterport3DSimulator and expose the
+# build-local directory through PYTHONPATH (the launch scripts do this).

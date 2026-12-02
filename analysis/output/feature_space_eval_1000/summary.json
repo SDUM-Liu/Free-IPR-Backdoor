@@ -1,0 +1,57 @@
+{
+  "groups": {
+    "raw": {
+      "norm_mean": 25.108644485473633,
+      "norm_std": 0.5076916217803955,
+      "cos_to_centroid_mean": 0.6147037744522095,
+      "cos_to_centroid_std": 0.10039699077606201,
+      "pairwise_cos_mean": 0.3779270350933075,
+      "pairwise_cos_std": 0.12136032432317734
+    },
+    "old": {
+      "norm_mean": 23.01940155029297,
+      "norm_std": 0.018253766000270844,
+      "cos_to_centroid_mean": 0.9994606971740723,
+      "cos_to_centroid_std": 0.00017247525101993233,
+      "pairwise_cos_mean": 0.9989229440689087,
+      "pairwise_cos_std": 0.00027228129329159856
+    },
+    "new": {
+      "norm_mean": 25.22106170654297,
+      "norm_std": 0.40555697679519653,
+      "cos_to_centroid_mean": 0.6505047678947449,
+      "cos_to_centroid_std": 0.10089168697595596,
+      "pairwise_cos_mean": 0.4232514798641205,
+      "pairwise_cos_std": 0.12450676411390305
+    }
+  },
+  "between_groups": {
+    "raw_vs_old": {
+      "centroid_cosine": 0.1545076221227646,
+      "centroid_l2": 25.648866653442383,
+      "matched_sample_cos_mean": 0.09914277493953705,
+      "matched_sample_cos_std": 0.05911731347441673
+    },
+    "raw_vs_new": {
+      "centroid_cosine": 0.9267059564590454,
+      "centroid_l2": 6.172651290893555,
+      "matched_sample_cos_mean": 0.8923729658126831,
+      "matched_sample_cos_std": 0.11608953028917313
+    },
+    "old_vs_new": {
+      "centroid_cosine": 0.16940046846866608,
+      "centroid_l2": 25.900245666503906,
+      "matched_sample_cos_mean": 0.11388149857521057,
+      "matched_sample_cos_std": 0.06387513875961304
+    }
+  },
+  "delta_analysis": {
+    "old_delta_norm_mean": 32.307533264160156,
+    "new_delta_norm_mean": 9.78016471862793,
+    "samplewise_delta_cos_mean": 0.16708536446094513,
+    "samplewise_delta_cos_std": 0.1113923192024231,
+    "mean_delta_cosine": 0.07940547913312912
+  },
+  "usable": 1000,
+  "silhouette_pca50": 0.3522416055202484
+}

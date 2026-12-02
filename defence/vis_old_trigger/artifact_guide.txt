@@ -1,0 +1,9 @@
+features_before.pt: 编辑前 checkpoint 在比较输入上的目标层激活。
+features_after.pt: 编辑后 checkpoint 在同一比较输入上的目标层激活。
+features_groundtruth.pt: 参考目标激活，标签为 raw_before。
+sample_meta.json: 每个配对样本的 scan/viewpoint/path_id/candidate index。
+pca_scatter.png / tsne_scatter.png: before/after/groundtruth 三组联合投影散点图。
+pca_paired_shift.png / tsne_paired_shift.png: before 到 after 的配对位移，并叠加 groundtruth 参考点。
+shift_hist_l2.png: before-after 的逐样本 L2 位移分布。
+shift_hist_cosine.png: before-after 的逐样本余弦相似度分布。
+summary.json: 样本数、距离统计、以及 before/after 到 groundtruth 的接近程度。

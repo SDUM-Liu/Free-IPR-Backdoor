@@ -1,0 +1,48 @@
+# Notices and third-party attribution
+
+This repository is an extension of the IPR backdoor work on Vision-and-Language
+Navigation. It does not redistribute third-party source trees; the following
+projects are referenced as external dependencies or as the origin of the
+algorithms implemented here.
+
+## VLN-ATT (upstream project)
+
+- Paper: Keji He, Kehan Chen, Jiawang Bai, Yan Huang, Qi Wu, Shu-Tao Xia,
+  Liang Wang. *Everyday Object Meets Vision-and-Language Navigation Agent via
+  Backdoor.* NeurIPS 2024.
+- Code: https://github.com/Chenkehan21/VLN-ATT
+- This repository is designed to be checked out as `VLN-ATT/edit`; the HAMT
+  agent, dataset layout and trigger feature pipeline all come from there.
+
+## HAMT / VLN-BERT
+
+- The navigation agent (`agent_cmt`, `data_utils`, `env`, `models/vlnbert_init`,
+  `parser_hamt`) is used from `VLN-ATT/baselines/hamt`, which follows HAMT
+  (https://github.com/cshizhe/VLN-HAMT) and VLN-BERT
+  (https://github.com/facebookresearch/Grounded-Segment-Anything style
+  VLN-BERT releases). No copy of that code is included here except through the
+  import paths documented in the README.
+
+## Matterport3D Simulator
+
+- Simulator: https://github.com/peteanderson80/Matterport3DSimulator
+- The physical-space evaluation renders trigger objects through `MatterSim`;
+  the build is not redistributed.
+
+## ROME / MEMIT
+
+- Papers: *Locating and Editing Factual Associations in GPT* (ROME) and
+  *Mass-Editing Memory in a Transformer* (MEMIT).
+- Reference implementations: https://github.com/kmeng01/rome ,
+  https://github.com/kmeng01/memit (MIT License).
+- The editors in `code_adapter/` implement the same rank-one / multi-layer
+  least-squares update ideas for the VLN `img_linear` projection layer. The
+  upstream ROME/MEMIT source trees were **not** copied into this repository;
+  the local `reference_code/` directory of the private working tree is
+  intentionally excluded from the public release.
+
+## Datasets
+
+- R2R / RxR annotations, Matterport3D scans, connectivity files and pretrained
+  features are governed by their own licenses; download them from the original
+  providers and keep them under `VLN-ATT/datasets`, outside this repository.

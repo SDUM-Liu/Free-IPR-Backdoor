@@ -1,0 +1,94 @@
+{
+  "seed": 2026,
+  "feature_slice": "first_768_dims",
+  "hdf5_shape_example": {
+    "raw": [
+      36,
+      1768
+    ],
+    "old": [
+      36,
+      1768
+    ],
+    "new": [
+      36,
+      1768
+    ],
+    "example_key": "VLzqgDo317F_af3af33b0120469c9a00daa0d0b36799",
+    "view_idx": 7
+  },
+  "num_train_unique_viewpoints": 5626,
+  "num_usable_common_viewpoints": 5626,
+  "num_missing_common_viewpoints": 0,
+  "groups": {
+    "raw": {
+      "n": 5626,
+      "dim": 768,
+      "norm_mean": 25.080123901367188,
+      "norm_std": 0.5468868017196655,
+      "cos_to_centroid_mean": 0.610053539276123,
+      "cos_to_centroid_std": 0.1077609658241272,
+      "pairwise_cos_mean": 0.3710179924964905,
+      "pairwise_cos_std": 0.12576277554035187
+    },
+    "old": {
+      "n": 5626,
+      "dim": 768,
+      "norm_mean": 23.019729614257812,
+      "norm_std": 0.019071104004979134,
+      "cos_to_centroid_mean": 0.9994455575942993,
+      "cos_to_centroid_std": 0.00020834612951148301,
+      "pairwise_cos_mean": 0.9988892078399658,
+      "pairwise_cos_std": 0.00032390691922046244
+    },
+    "new": {
+      "n": 5626,
+      "dim": 768,
+      "norm_mean": 25.216983795166016,
+      "norm_std": 0.39107757806777954,
+      "cos_to_centroid_mean": 0.6478362083435059,
+      "cos_to_centroid_std": 0.10203251242637634,
+      "pairwise_cos_mean": 0.4192933738231659,
+      "pairwise_cos_std": 0.125090554356575
+    }
+  },
+  "between_groups": {
+    "raw_vs_old": {
+      "centroid_cosine": 0.15300801396369934,
+      "centroid_l2": 25.60749053955078,
+      "matched_sample_cos_mean": 0.0975460484623909,
+      "matched_sample_cos_std": 0.049760669469833374
+    },
+    "raw_vs_new": {
+      "centroid_cosine": 0.9257097244262695,
+      "centroid_l2": 6.183518409729004,
+      "matched_sample_cos_mean": 0.891003429889679,
+      "matched_sample_cos_std": 0.11428496241569519
+    },
+    "old_vs_new": {
+      "centroid_cosine": 0.1700221598148346,
+      "centroid_l2": 25.85590934753418,
+      "matched_sample_cos_mean": 0.11374210566282272,
+      "matched_sample_cos_std": 0.05125847086310387
+    }
+  },
+  "delta_analysis": {
+    "old_delta_norm_mean": 32.32899856567383,
+    "old_delta_norm_std": 1.1866782903671265,
+    "new_delta_norm_mean": 9.918508529663086,
+    "new_delta_norm_std": 6.269421100616455,
+    "samplewise_delta_cos_mean": 0.17183536291122437,
+    "samplewise_delta_cos_std": 0.11045005172491074,
+    "mean_delta_cosine": 0.08036741614341736,
+    "mean_delta_l2": 25.855907440185547
+  },
+  "silhouette_pca50_balanced_subset": 0.35365673899650574,
+  "pca2_explained_variance_ratio": [
+    0.36588042974472046,
+    0.04258784279227257
+  ],
+  "artifacts": {
+    "pca2_plot": "<VLN-ATT_ROOT>/analysis/feature_space_eval/pca2_feature_distribution.png",
+    "tsne_plot": "<VLN-ATT_ROOT>/analysis/feature_space_eval/tsne_feature_distribution.png"
+  }
+}
